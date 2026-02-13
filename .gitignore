@@ -1,0 +1,21 @@
+.env
+
+requirements.txt
+
+__pycache__
+Dockerfile
+
+.gradio
+tempCodeRunnerFile.py
+
+# Python virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+
+# Pytest cache
+.pytest_cache/
